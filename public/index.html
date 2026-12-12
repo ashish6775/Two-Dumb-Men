@@ -4,89 +4,225 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Two friends, two bikes, and the roads in between. Follow the Two Dumb Men ride journal.">
-  <meta name="theme-color" content="#f8f6f0">
+  <meta name="theme-color" content="#29352d">
   <link rel="canonical" href="https://twodumbmen.web.app/">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
-  <title>Two Dumb Men — A bike travel journal</title>
+  <title>Two Dumb Men — Letters from the road</title>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="wrap masthead-inner">
-      <a class="brand" href="./" aria-label="Two Dumb Men home">two dumb men<span>✳</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#journal">The journal</a>
-        <a href="#about">About us</a>
-        <a class="nav-pill" href="#journal">Come along <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
-  </header>
-
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✳</span> A little travel journal</p>
-        <h1 id="hero-title">Two friends.<br>One very long <em>ride.</em></h1>
-        <p class="hero-intro">We’re two mates who like taking the scenic route. Follow along for the roads, roadside chai, wrong turns, and stories we bring home.</p>
-        <a class="text-link" href="#journal">Read our journal <span aria-hidden="true">↓</span></a>
+    <section class="hero-carousel" id="top" aria-label="Two Dumb Men travel journal highlights">
+      <div class="slides" aria-live="off">
+        <article class="slide is-active" data-slide="0" aria-hidden="false">
+          <img src="media/ride-placeholder.svg" alt="" class="slide-image">
+          <div class="slide-shade"></div>
+          <p class="slide-caption"><span class="pin" aria-hidden="true">⌖</span> TAKING THE LONG WAY ROUND <small>ONE RIDE AT A TIME</small></p>
+        </article>
+        <article class="slide" data-slide="1" aria-hidden="true">
+          <img src="media/hills-placeholder.svg" alt="" class="slide-image">
+          <div class="slide-shade"></div>
+          <p class="slide-caption"><span class="pin" aria-hidden="true">⌖</span> ROUTES TO BE REVEALED <small>THE MAP IS STILL OPEN</small></p>
+        </article>
+        <article class="slide" data-slide="2" aria-hidden="true">
+          <img src="media/bikes-placeholder.svg" alt="" class="slide-image">
+          <div class="slide-shade"></div>
+          <p class="slide-caption"><span class="pin" aria-hidden="true">⌖</span> COLLECTING MOMENTS, NOT MILES <small>STORIES FROM THE ROAD</small></p>
+        </article>
       </div>
-      <figure class="art-frame hero-art">
-        <img src="media/ride-placeholder.svg" alt="Illustrated placeholder for a road trip through the hills">
-        <figcaption><span class="caption-dot" aria-hidden="true"></span> Our next story is taking shape</figcaption>
-      </figure>
-      <div class="hero-note" aria-hidden="true"><span>TAKE THE</span><span>LONG WAY</span><span>HOME ↗</span></div>
-    </section>
 
-    <section class="intro-strip" aria-label="Our travel motto">
-      <div class="wrap strip-inner"><span>Less of a plan</span><span class="strip-star" aria-hidden="true">✳</span><span>More of a story</span><span class="strip-star" aria-hidden="true">✳</span><span>Always one more kilometre</span></div>
-    </section>
+      <header class="masthead">
+        <a class="brand" href="./" aria-label="Two Dumb Men home"><img class="brand-logo" src="media/two-dumb-men-header-logo.png" alt=""></a>
+        <nav aria-label="Main navigation">
+          <a href="#journal">The Journal</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#story">Our Story</a>
+          <a href="#resources">Resources</a>
+        </nav>
+        <a class="letters-link" href="#letters">Letters from the road <span aria-hidden="true">↗</span></a>
+      </header>
 
-    <section class="journal section wrap" id="journal" aria-labelledby="journal-title">
-      <div class="section-heading">
-        <div><p class="eyebrow">Notes from the road</p><h2 id="journal-title">The ride journal</h2></div>
-        <p>Routes, pit stops, and the small moments that make a trip.</p>
-      </div>
-      <article class="featured-story">
-        <a class="story-image art-frame" href="#about" aria-label="Read the first ride story, coming soon">
-          <img src="media/map-placeholder.svg" alt="Illustrated placeholder map with a winding route">
-          <span class="image-tag">First ride · Coming soon</span>
-        </a>
-        <div class="story-copy">
-          <p class="story-meta"><span>OUR FIRST ENTRY</span><span>—</span><span>ROUTE TO BE REVEALED</span></p>
-          <h3>Every good story starts somewhere.</h3>
-          <p>We’re getting the bikes ready and the first story on the page. Soon, you can follow the route with us, from the first turn to the last cup of chai.</p>
-          <a class="text-link" href="#about">Meet the riders <span aria-hidden="true">↗</span></a>
+      <div class="carousel-controls">
+        <div class="slide-dots" role="group" aria-label="Choose a carousel image">
+          <button class="slide-dot is-active" type="button" aria-label="Show slide 1" aria-current="true"></button>
+          <button class="slide-dot" type="button" aria-label="Show slide 2"></button>
+          <button class="slide-dot" type="button" aria-label="Show slide 3"></button>
         </div>
-      </article>
-      <div class="journal-cards" aria-label="More stories coming soon">
-        <article class="journal-card">
-          <div class="card-art art-frame"><img src="media/hills-placeholder.svg" alt="Illustrated placeholder of a winding mountain road"><span class="placeholder-label">STORY IN PROGRESS</span></div>
-          <p class="card-kicker">THE ROUTE</p><h3>Somewhere beyond the next bend</h3><p>Our first route notes are on their way.</p>
-        </article>
-        <article class="journal-card">
-          <div class="card-art art-frame"><img src="media/chai-placeholder.svg" alt="Illustrated placeholder of two cups of roadside chai"><span class="placeholder-label">STORY IN PROGRESS</span></div>
-          <p class="card-kicker">THE PIT STOP</p><h3>Good chai. Questionable directions.</h3><p>Every ride has a stop worth remembering.</p>
-        </article>
-        <article class="journal-card">
-          <div class="card-art art-frame"><img src="media/bikes-placeholder.svg" alt="Illustrated placeholder of two parked touring bikes"><span class="placeholder-label">STORY IN PROGRESS</span></div>
-          <p class="card-kicker">THE TWO OF US</p><h3>Two bikes, one shared toolkit</h3><p>A little about who’s behind the handlebars.</p>
-        </article>
       </div>
     </section>
 
-    <section class="about-section" id="about" aria-labelledby="about-title">
-      <div class="wrap about-inner">
-        <div class="about-art art-frame"><img src="media/bikes-placeholder.svg" alt="Illustrated placeholder of two bikes leaning together"><span class="about-stamp">EST. ON THE ROAD<br>✳ SINCE ALWAYS</span></div>
-        <div class="about-copy"><p class="eyebrow">Two riders, one journal</p><h2 id="about-title">We’re not experts.<br>We just <em>keep going.</em></h2><p>We’re two friends finding our way around on two wheels. This space is for the detours, the discoveries, and the good stories that happen between here and there.</p><a class="text-link" href="#journal">See where we go <span aria-hidden="true">↗</span></a></div>
+    <section class="destinations-section" id="destinations" aria-labelledby="destinations-title">
+      <div class="destinations-inner">
+        <p class="eyebrow">Stories with a sense of place</p>
+        <div class="destination-heading-row">
+          <h2 id="destinations-title"><span>Pick your next</span><em class="serif-em">little adventure.</em></h2>
+          <div class="destination-heading-actions">
+            <a class="all-destinations" href="#destination-cards">All destinations <span aria-hidden="true">↗</span></a>
+            <div class="destination-arrows" role="group" aria-label="Browse destinations">
+              <button type="button" class="destination-arrow-button is-previous" aria-label="Previous destinations">←</button>
+              <button type="button" class="destination-arrow-button is-next" aria-label="Next destinations">→</button>
+            </div>
+          </div>
+        </div>
+        <div class="destination-grid" id="destination-cards">
+          <article class="destination-card">
+            <div class="destination-image"><img src="media/ride-placeholder.svg" alt="Illustrated destination image placeholder"><span class="destination-number">01</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
+            <div class="destination-card-heading"><h3>Portugal</h3></div>
+            <p>Slow days &amp; salty hair</p>
+          </article>
+          <article class="destination-card">
+            <div class="destination-image"><img src="media/ride-placeholder.svg" alt="Illustrated destination image placeholder"><span class="destination-number">02</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
+            <div class="destination-card-heading"><h3>Morocco</h3></div>
+            <p>A little outside our comfort zone</p>
+          </article>
+          <article class="destination-card">
+            <div class="destination-image"><img src="media/ride-placeholder.svg" alt="Illustrated destination image placeholder"><span class="destination-number">03</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
+            <div class="destination-card-heading"><h3>Italy</h3></div>
+            <p>Pasta, piazzas &amp; little adventures</p>
+          </article>
+          <article class="destination-card">
+            <div class="destination-image"><img src="media/ride-placeholder.svg" alt="Illustrated destination image placeholder"><span class="destination-number">04</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
+            <div class="destination-card-heading"><h3>Slovenia</h3></div>
+            <p>Lakes, mountains &amp; muddy boots</p>
+          </article>
+        </div>
+        <div class="destination-rule" aria-hidden="true"></div>
+        <p class="destination-note"><em>Not a checklist. Just places we’ve made memories</em></p>
+      </div>
+      <p class="destination-side-label" aria-hidden="true">Where the road takes us</p>
+    </section>
+
+    <section class="story-section" id="story" aria-labelledby="story-title">
+      <div class="story-visual"><img src="media/bikes-placeholder.svg" alt="Illustrated placeholder of two touring motorcycles waiting together on a mountain road"></div>
+      <div class="story-panel">
+        <p class="story-side-label" aria-hidden="true">A story still in motion</p>
+        <div class="story-panel-inner">
+          <p class="story-eyebrow">Hello, we’re Two Dumb Men</p>
+          <h2 id="story-title">Two friends.<br>Two bikes.<br><em>One open road.</em></h2>
+          <p>We’re two friends who traded the usual route for more room to wander. These days, we ride, learn as we go, and look for the extraordinary in ordinary places.</p>
+          <p>The road isn’t always smooth: wrong turns, roadside fixes, questionable plans, and plenty to laugh about. That’s the adventure we want to remember.</p>
+          <p class="story-signature">Abhishek &amp; Ashish</p>
+          <a class="story-link" href="#letters">Letters from the road <span aria-hidden="true">→</span></a>
+        </div>
       </div>
     </section>
+
+    <section class="letters-section" id="letters" aria-labelledby="letters-title">
+      <p class="letters-side-label" aria-hidden="true">A postcard for your inbox</p>
+      <div class="letters-panel">
+        <div class="letters-copy">
+          <p class="letters-eyebrow"><span aria-hidden="true">✉</span> Letters from the road</p>
+          <h1 id="letters-title">A little<br>adventure.<br><em>Delivered.</em></h1>
+          <p class="letters-description">Pull up a camp chair. We’ll share travel guides, honest stories from two friends on two wheels, and the little discoveries that don’t always make the blog.</p>
+          <p class="letters-signoff">Good stories. No noise. From two friends to yours.</p>
+        </div>
+
+        <form class="letters-form">
+          <label for="first-name">First name <span>(optional)</span></label>
+          <input id="first-name" name="firstName" type="text" autocomplete="given-name" placeholder="What should we call you?">
+
+          <label for="email-address">Email address</label>
+          <input id="email-address" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+
+          <label class="letters-consent" for="email-consent">
+            <input id="email-consent" name="consent" type="checkbox" required>
+            <span>I’d love to receive letters from Two Dumb Men.</span>
+          </label>
+
+          <button class="letters-submit" type="submit">Count me in <span aria-hidden="true">→</span></button>
+          <p class="letters-privacy">We’re getting our letters ready. Sign-ups aren’t open just yet.</p>
+          <p class="letters-form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
   </main>
 
-  <footer class="footer wrap">
-    <a class="brand" href="./">two dumb men<span>✳</span></a>
-    <p>Made for the love of the long way round.</p>
-    <a class="back-top" href="#main">Back to top ↑</a>
+  <footer class="site-footer">
+    <div class="footer-topline">
+      <p>Two riders. One big adventure.</p>
+      <a href="#letters">Get to know us <span aria-hidden="true">↗</span></a>
+    </div>
+    <h2 class="footer-wordmark">TWO DUMB MEN</h2>
+    <div class="footer-bottomline">
+      <a class="footer-signature" href="./" aria-label="Two Dumb Men home">
+        <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M3 35 17 7l8 15 6-10 14 23H3Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.5"/></svg>
+        <span>Two Dumb Men</span>
+      </a>
+      <nav aria-label="Footer navigation">
+        <a href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1V10Z"/></svg><span>Home</span></a>
+        <a href="#destinations"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="11" r="8"/><path d="m14.8 8.2-1.7 4.9-4.9 1.7 1.7-4.9 4.9-1.7ZM12 19v3"/></svg><span>Destinations</span></a>
+        <a href="#letters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM15 3v5h5M8 12h8M8 16h8"/></svg><span>Letters</span></a>
+        <a href="mailto:twodumbmen@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email us</span></a>
+        <a href="https://www.instagram.com/twodumbmen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram</span></a>
+        <a href="https://www.youtube.com/@2dumbmen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg><span>YouTube</span></a>
+      </nav>
+      <p class="footer-copyright">© 2026 Two Dumb Men</p>
+    </div>
+    <p class="footer-last-line">A little less stuff. A little more world. A whole lot of together.</p>
   </footer>
+
+  <script>
+    (() => {
+      const slides = [...document.querySelectorAll('.slide')];
+      const dots = [...document.querySelectorAll('.slide-dot')];
+      const carousel = document.querySelector('.hero-carousel');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      let active = 0;
+      let paused = reducedMotion.matches;
+      let timer;
+      let pointerStart = null;
+
+      function showSlide(index) {
+        active = (index + slides.length) % slides.length;
+        slides.forEach((slide, position) => {
+          const selected = position === active;
+          slide.classList.toggle('is-active', selected);
+          slide.setAttribute('aria-hidden', String(!selected));
+          dots[position].classList.toggle('is-active', selected);
+          if (selected) dots[position].setAttribute('aria-current', 'true');
+          else dots[position].removeAttribute('aria-current');
+        });
+      }
+
+      function stopTimer() { window.clearInterval(timer); }
+      function startTimer() {
+        stopTimer();
+        if (!paused && !document.hidden) timer = window.setInterval(() => showSlide(active + 1), 10000);
+      }
+      dots.forEach((dot, index) => dot.addEventListener('click', () => { showSlide(index); startTimer(); }));
+      carousel.addEventListener('pointerdown', event => {
+        if (event.target.closest('a, button')) return;
+        pointerStart = { x: event.clientX, y: event.clientY };
+      });
+      carousel.addEventListener('pointerup', event => {
+        if (!pointerStart) return;
+        const deltaX = event.clientX - pointerStart.x;
+        const deltaY = event.clientY - pointerStart.y;
+        pointerStart = null;
+        if (Math.abs(deltaX) < 45 || Math.abs(deltaX) <= Math.abs(deltaY)) return;
+        showSlide(active + (deltaX < 0 ? 1 : -1));
+        startTimer();
+      });
+      carousel.addEventListener('pointercancel', () => { pointerStart = null; });
+      document.addEventListener('visibilitychange', startTimer);
+      reducedMotion.addEventListener('change', event => { paused = event.matches; startTimer(); });
+      startTimer();
+
+      const destinations = document.querySelector('.destination-grid');
+      document.querySelector('.destination-arrow-button.is-next').addEventListener('click', () => {
+        destinations.append(destinations.firstElementChild);
+      });
+      document.querySelector('.destination-arrow-button.is-previous').addEventListener('click', () => {
+        destinations.prepend(destinations.lastElementChild);
+      });
+
+      document.querySelector('.letters-form').addEventListener('submit', event => {
+        event.preventDefault();
+        document.querySelector('.letters-form-status').textContent = 'Thanks for your interest. Newsletter sign-up is coming soon.';
+      });
+    })();
+  </script>
 </body>
 </html>
