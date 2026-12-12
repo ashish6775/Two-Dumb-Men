@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated hill road placeholder</title><desc id="desc">A narrow road winds through soft green mountain layers.</desc>
+  <rect width="800" height="560" fill="#dfc9aa"/><circle cx="600" cy="123" r="58" fill="#f3d992"/>
+  <path d="m0 285 160-155 128 151 151-195 171 203 89-104 101 105v270H0Z" fill="#aaa181"/>
+  <path d="m0 361 148-108 122 88 158-107 153 136 110-92 109 105v177H0Z" fill="#829079"/>
+  <path d="M0 440q177-107 326-18t257-9q109-79 217-9v156H0Z" fill="#5b725e"/>
+  <path d="M217 560q-7-94 67-131 67-34 130-1 52 27 88-12 39-44 80-57 35-12 69 4" fill="none" stroke="#eedbb8" stroke-width="58"/>
+  <path d="M217 560q-7-94 67-131 67-34 130-1 52 27 88-12 39-44 80-57 35-12 69 4" fill="none" stroke="#b98c66" stroke-width="4" stroke-dasharray="10 12"/>
+</svg>

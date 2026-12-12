@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated roadside chai placeholder</title><desc id="desc">Two cups of chai sit on a small table beside the road.</desc>
+  <rect width="800" height="560" fill="#e9d8c3"/><path d="M0 333q160-36 316 0t286 0q98-24 198-2v229H0Z" fill="#87917b"/>
+  <path d="M0 397q167-49 314 0t279 0q100-34 207-8v171H0Z" fill="#61745e"/>
+  <path d="M0 452q156-45 322 2t297-4q95-31 181-14v124H0Z" fill="#50654f"/>
+  <path d="M177 354h442l-36 32H212Z" fill="#865e43"/><path d="m228 386-27 149m354-149 29 149" stroke="#76533d" stroke-width="15" stroke-linecap="round"/>
+  <ellipse cx="337" cy="348" rx="73" ry="30" fill="#f3eee1"/><path d="M264 339h146l-14 86q-58 46-118 0Z" fill="#fffaf0"/><ellipse cx="337" cy="341" rx="73" ry="27" fill="#c68c5c"/><path d="M408 354q61-18 51 30-5 23-61 14" fill="none" stroke="#fffaf0" stroke-width="14"/>
+  <ellipse cx="525" cy="352" rx="61" ry="24" fill="#f3eee1"/><path d="M464 345h122l-11 69q-52 39-100 0Z" fill="#fffaf0"/><ellipse cx="525" cy="347" rx="61" ry="22" fill="#c68c5c"/><path d="M585 358q46-13 38 24-5 18-49 12" fill="none" stroke="#fffaf0" stroke-width="12"/>
+  <path d="M312 301q-17-28 4-48m183 50q-17-29 5-48" fill="none" stroke="#fffaf0" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+</svg>

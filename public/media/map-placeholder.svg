@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated route map placeholder</title><desc id="desc">A paper map with a dotted route winding between small hills.</desc>
+  <rect width="1000" height="640" fill="#e4e7d9"/><path d="M60 90 345 42l301 55 285-56v500l-291 55-290-47-290 63Z" fill="#faf6e9" stroke="#c9c9b5" stroke-width="5"/>
+  <path d="M96 214q99-116 196-2t193 0q91-111 190 6t208 7" fill="none" stroke="#d8ddcd" stroke-width="27" stroke-linecap="round"/>
+  <path d="M146 499q97-133 197-61t132-72q32-119 148-70t79-119q-22-76 118-121" fill="none" stroke="#d78958" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 21"/>
+  <circle cx="146" cy="499" r="19" fill="#526853"/><circle cx="820" cy="56" r="19" fill="#d78958"/>
+  <path d="m278 354 43-67 42 67Zm483 99 33-53 34 53Z" fill="#a9b49a"/><path d="m287 353 34-53 34 53" fill="none" stroke="#f8f6f0" stroke-width="7"/>
+  <g fill="#53664f"><circle cx="178" cy="151" r="11"/><circle cx="207" cy="152" r="11"/><circle cx="193" cy="125" r="13"/><circle cx="720" cy="390" r="11"/><circle cx="749" cy="391" r="11"/><circle cx="735" cy="364" r="13"/></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated touring bikes placeholder</title><desc id="desc">Two simple touring bicycles wait together beneath a tree.</desc>
+  <rect width="800" height="560" fill="#e6d7bd"/><circle cx="647" cy="107" r="61" fill="#f2d28f"/>
+  <path d="M0 310q165-83 323 6t286-9q109-63 191-9v262H0Z" fill="#9ba087"/><path d="M0 391q155-84 327-5t281-5q103-55 192-12v191H0Z" fill="#697d64"/>
+  <path d="M145 454a70 70 0 1 0 140 0 70 70 0 1 0-140 0Zm291 0a70 70 0 1 0 140 0 70 70 0 1 0-140 0Z" fill="none" stroke="#394b40" stroke-width="9"/>
+  <path d="m215 454 70-98 58 98-128 0 54-88h84m137 88 71-98 58 98H436l54-88h85" fill="none" stroke="#394b40" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m272 344 27 0m217 0 27 0m-253 111-15 0m291 0-16 0" stroke="#394b40" stroke-width="10" stroke-linecap="round"/>
+  <path d="M99 330V205m-40 38q40-68 81 0m-68-28q27-43 54 0" fill="none" stroke="#526853" stroke-width="12" stroke-linecap="round"/><circle cx="99" cy="191" r="54" fill="#71866c"/>
+  <path d="M80 277v-50m38 48v-45m311 0h31m54 0h36" stroke="#d78958" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+</svg>

@@ -1,8 +1,14 @@
 # Two Dumb Men
 
-A static bike travel journal for `https://twodumbmen.web.app/`. The
-display name is provisional. Add ride stories in `public/index.html`
-and place trip photos under `public/` when available.
+A static bike travel journal for `https://twodumbmen.web.app/`. The homepage
+uses a warm, editorial travel-blog layout inspired by Hostinger's The Wandering
+Hartleys family travel template. It currently uses original SVG illustrations
+as temporary image placeholders; no trip photographs are included. Update the
+placeholder captions and story copy in `public/index.html` as real ride stories
+are ready.
+
+See `PROJECT_CONTEXT.md` for this site's ongoing handover. It is maintained
+separately from the Gulp project context.
 
 Preview by serving `public/` with any static HTTP server, for example
 `python3 -m http.server --directory public 8000`.

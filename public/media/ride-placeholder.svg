@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 800" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated ride placeholder</title><desc id="desc">A winding road through layered green hills under a warm sun.</desc>
+  <rect width="900" height="800" fill="#e8c6a4"/><circle cx="650" cy="205" r="92" fill="#f5d68f"/>
+  <path d="M0 390 170 230l108 108 150-180 193 226 100-118 179 154v380H0Z" fill="#9b9a74"/>
+  <path d="m0 456 196-146 130 110 187-150 205 187 91-105 91 94v354H0Z" fill="#73836b"/>
+  <path d="M0 564q177-120 331-31t290 19q148-101 279-19v267H0Z" fill="#526c58"/>
+  <path d="M538 800c26-131 186-186 175-287-8-75-126-91-180-144-34-34-26-74 1-107 31-38 85-55 130-79" fill="none" stroke="#f3dfba" stroke-width="93"/>
+  <path d="M538 800c26-131 186-186 175-287-8-75-126-91-180-144-34-34-26-74 1-107 31-38 85-55 130-79" fill="none" stroke="#bf8e62" stroke-width="5" stroke-dasharray="13 17"/>
+  <path d="M75 675h255M97 700h150" stroke="#d8d0ad" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+</svg>
