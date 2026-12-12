@@ -10,6 +10,8 @@ Updated 12 December 2026.
   `PROJECT_CONTEXT.md`.
 - Firebase Hosting serves the `public/` directory; `firebase.json` targets the
   `twodumbmen` Hosting site.
+- The production site was deployed from commit `42fc98f` on 12 December 2026:
+  `https://twodumbmen.web.app/`.
 - The homepage in `public/index.html` is a bike travel journal for two friends.
   Its warm, editorial travel-blog layout is inspired by Hostinger's The
   Wandering Hartleys family travel blog template:
@@ -90,4 +92,3 @@ Updated 12 December 2026.
   and Resources links still point to sections that were removed.
 - The latest carousel and destinations layout have not been checked in a
   browser at mobile and desktop sizes.
-- The latest carousel/navigation changes have not been deployed.
