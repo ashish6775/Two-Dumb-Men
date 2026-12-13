@@ -13,42 +13,38 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <main id="main">
+    <header class="masthead">
+      <a class="brand" href="./" aria-label="Two Dumb Men home"><img class="brand-logo" src="media/White Logo.png" alt=""></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="main-navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-navigation" aria-label="Main navigation">
+        <a href="#journal">The Journal</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#story">Our Story</a>
+        <a href="#resources">Resources</a>
+      </nav>
+      <a class="letters-link" href="#letters">Letters from the road <span aria-hidden="true">↗</span></a>
+    </header>
+
     <section class="hero-carousel" id="top" aria-label="Two Dumb Men travel journal highlights">
       <div class="slides" aria-live="off">
         <article class="slide is-active" data-slide="0" aria-hidden="false">
-          <img src="media/ride-placeholder.svg" alt="" class="slide-image">
-          <div class="slide-shade"></div>
-          <p class="slide-caption"><span class="pin" aria-hidden="true">⌖</span> TAKING THE LONG WAY ROUND <small>ONE RIDE AT A TIME</small></p>
+          <img src="media/first-carousel-right.webp" alt="" class="slide-image">
+          <img src="media/first-carousel-second.webp" alt="" class="slide-image-secondary">
+          <div class="slide-copy">
+            <h1>Growing up.<br>Roaming <em class="serif-em">free.</em></h1>
+            <p>We’re Abhishek &amp; Ashish, two friends taking the long way round.<br>Making a home wherever the road takes us.</p>
+          </div>
+          <div class="carousel-social-links" aria-label="Follow Two Dumb Men">
+            <a href="https://www.instagram.com/twodumbmen" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)">
+              <svg class="instagram-icon" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="instagram-gradient" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".5" stop-color="#fa7e1e"/><stop offset=".75" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" class="instagram-dot"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@2dumbmen" target="_blank" rel="noopener noreferrer" aria-label="YouTube (opens in a new tab)">
+              <svg class="youtube-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg>
+            </a>
+          </div>
         </article>
-        <article class="slide" data-slide="1" aria-hidden="true">
-          <img src="media/hills-placeholder.svg" alt="" class="slide-image">
-          <div class="slide-shade"></div>
-          <p class="slide-caption"><span class="pin" aria-hidden="true">⌖</span> ROUTES TO BE REVEALED <small>THE MAP IS STILL OPEN</small></p>
-        </article>
-        <article class="slide" data-slide="2" aria-hidden="true">
-          <img src="media/bikes-placeholder.svg" alt="" class="slide-image">
-          <div class="slide-shade"></div>
-          <p class="slide-caption"><span class="pin" aria-hidden="true">⌖</span> COLLECTING MOMENTS, NOT MILES <small>STORIES FROM THE ROAD</small></p>
-        </article>
-      </div>
-
-      <header class="masthead">
-        <a class="brand" href="./" aria-label="Two Dumb Men home"><img class="brand-logo" src="media/two-dumb-men-header-logo.png" alt=""></a>
-        <nav aria-label="Main navigation">
-          <a href="#journal">The Journal</a>
-          <a href="#destinations">Destinations</a>
-          <a href="#story">Our Story</a>
-          <a href="#resources">Resources</a>
-        </nav>
-        <a class="letters-link" href="#letters">Letters from the road <span aria-hidden="true">↗</span></a>
-      </header>
-
-      <div class="carousel-controls">
-        <div class="slide-dots" role="group" aria-label="Choose a carousel image">
-          <button class="slide-dot is-active" type="button" aria-label="Show slide 1" aria-current="true"></button>
-          <button class="slide-dot" type="button" aria-label="Show slide 2"></button>
-          <button class="slide-dot" type="button" aria-label="Show slide 3"></button>
-        </div>
       </div>
     </section>
 
@@ -67,24 +63,24 @@
         </div>
         <div class="destination-grid" id="destination-cards">
           <article class="destination-card">
-            <div class="destination-image"><img src="media/ride-placeholder.svg" alt="Illustrated destination image placeholder"><span class="destination-number">01</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
-            <div class="destination-card-heading"><h3>Portugal</h3></div>
-            <p>Slow days &amp; salty hair</p>
+            <div class="destination-image"><img src="media/destination-leh.webp" alt="Mountain valley and river in Leh"><span class="destination-number">01</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
+            <div class="destination-card-heading"><h3>Leh</h3></div>
+            <p>High roads &amp; wide skies</p>
           </article>
           <article class="destination-card">
-            <div class="destination-image"><img src="media/ride-placeholder.svg" alt="Illustrated destination image placeholder"><span class="destination-number">02</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
-            <div class="destination-card-heading"><h3>Morocco</h3></div>
-            <p>A little outside our comfort zone</p>
+            <div class="destination-image"><img src="media/destination-pangi.webp" alt="Snow-covered peaks and green valley in Pangi"><span class="destination-number">02</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
+            <div class="destination-card-heading"><h3>Pangi</h3></div>
+            <p>Winding roads, quiet valleys</p>
           </article>
           <article class="destination-card">
-            <div class="destination-image"><img src="media/ride-placeholder.svg" alt="Illustrated destination image placeholder"><span class="destination-number">03</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
-            <div class="destination-card-heading"><h3>Italy</h3></div>
-            <p>Pasta, piazzas &amp; little adventures</p>
+            <div class="destination-image"><img src="media/destination-bir-billing.webp" alt="A tent above the clouds in Bir Billing"><span class="destination-number">03</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
+            <div class="destination-card-heading"><h3>Bir Billing</h3></div>
+            <p>Mountain days &amp; open skies</p>
           </article>
           <article class="destination-card">
-            <div class="destination-image"><img src="media/ride-placeholder.svg" alt="Illustrated destination image placeholder"><span class="destination-number">04</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
-            <div class="destination-card-heading"><h3>Slovenia</h3></div>
-            <p>Lakes, mountains &amp; muddy boots</p>
+            <div class="destination-image"><img src="media/destination-adi-kailash.webp" alt="Snow-capped mountains and a sacred lake in Adi Kailash"><span class="destination-number">04</span><span class="destination-arrow" aria-hidden="true">↗</span></div>
+            <div class="destination-card-heading"><h3>Adi Kailash</h3></div>
+            <p>A journey beyond the familiar</p>
           </article>
         </div>
         <div class="destination-rule" aria-hidden="true"></div>
@@ -94,7 +90,7 @@
     </section>
 
     <section class="story-section" id="story" aria-labelledby="story-title">
-      <div class="story-visual"><img src="media/bikes-placeholder.svg" alt="Illustrated placeholder of two touring motorcycles waiting together on a mountain road"></div>
+      <div class="story-visual"><img src="media/story-two-dumb-men.webp" alt="Two riders posing beside their touring motorcycle"></div>
       <div class="story-panel">
         <p class="story-side-label" aria-hidden="true">A story still in motion</p>
         <div class="story-panel-inner">
@@ -155,8 +151,8 @@
         <a href="#destinations"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="11" r="8"/><path d="m14.8 8.2-1.7 4.9-4.9 1.7 1.7-4.9 4.9-1.7ZM12 19v3"/></svg><span>Destinations</span></a>
         <a href="#letters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM15 3v5h5M8 12h8M8 16h8"/></svg><span>Letters</span></a>
         <a href="mailto:twodumbmen@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email us</span></a>
-        <a href="https://www.instagram.com/twodumbmen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram</span></a>
-        <a href="https://www.youtube.com/@2dumbmen"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg><span>YouTube</span></a>
+        <a href="https://www.instagram.com/twodumbmen" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram</span></a>
+        <a href="https://www.youtube.com/@2dumbmen" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></svg><span>YouTube</span></a>
       </nav>
       <p class="footer-copyright">© 2026 Two Dumb Men</p>
     </div>
@@ -168,11 +164,36 @@
       const slides = [...document.querySelectorAll('.slide')];
       const dots = [...document.querySelectorAll('.slide-dot')];
       const carousel = document.querySelector('.hero-carousel');
+      const masthead = document.querySelector('.masthead');
+      const menuToggle = document.querySelector('.menu-toggle');
+      const mobileHeader = window.matchMedia('(max-width: 760px)');
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
       let active = 0;
       let paused = reducedMotion.matches;
       let timer;
       let pointerStart = null;
+
+      function setMenuOpen(open) {
+        masthead.classList.toggle('mobile-menu-open', open);
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      }
+
+      function updateHeader() {
+        const scrolled = window.scrollY > 100;
+        masthead.classList.toggle('is-scrolled', scrolled);
+        if (!scrolled || !mobileHeader.matches) setMenuOpen(false);
+      }
+
+      menuToggle.addEventListener('click', () => {
+        setMenuOpen(!masthead.classList.contains('mobile-menu-open'));
+      });
+      masthead.querySelectorAll('nav a, .letters-link').forEach(link => {
+        link.addEventListener('click', () => setMenuOpen(false));
+      });
+      window.addEventListener('scroll', updateHeader, { passive: true });
+      window.addEventListener('resize', updateHeader);
+      updateHeader();
 
       function showSlide(index) {
         active = (index + slides.length) % slides.length;
@@ -191,32 +212,40 @@
         stopTimer();
         if (!paused && !document.hidden) timer = window.setInterval(() => showSlide(active + 1), 10000);
       }
-      dots.forEach((dot, index) => dot.addEventListener('click', () => { showSlide(index); startTimer(); }));
-      carousel.addEventListener('pointerdown', event => {
-        if (event.target.closest('a, button')) return;
-        pointerStart = { x: event.clientX, y: event.clientY };
-      });
-      carousel.addEventListener('pointerup', event => {
-        if (!pointerStart) return;
-        const deltaX = event.clientX - pointerStart.x;
-        const deltaY = event.clientY - pointerStart.y;
-        pointerStart = null;
-        if (Math.abs(deltaX) < 45 || Math.abs(deltaX) <= Math.abs(deltaY)) return;
-        showSlide(active + (deltaX < 0 ? 1 : -1));
+      if (slides.length > 1) {
+        dots.forEach((dot, index) => dot.addEventListener('click', () => { showSlide(index); startTimer(); }));
+        carousel.addEventListener('pointerdown', event => {
+          if (event.target.closest('a, button')) return;
+          pointerStart = { x: event.clientX, y: event.clientY };
+        });
+        carousel.addEventListener('pointerup', event => {
+          if (!pointerStart) return;
+          const deltaX = event.clientX - pointerStart.x;
+          const deltaY = event.clientY - pointerStart.y;
+          pointerStart = null;
+          if (Math.abs(deltaX) < 45 || Math.abs(deltaX) <= Math.abs(deltaY)) return;
+          showSlide(active + (deltaX < 0 ? 1 : -1));
+          startTimer();
+        });
+        carousel.addEventListener('pointercancel', () => { pointerStart = null; });
+        document.addEventListener('visibilitychange', startTimer);
+        reducedMotion.addEventListener('change', event => { paused = event.matches; startTimer(); });
         startTimer();
-      });
-      carousel.addEventListener('pointercancel', () => { pointerStart = null; });
-      document.addEventListener('visibilitychange', startTimer);
-      reducedMotion.addEventListener('change', event => { paused = event.matches; startTimer(); });
-      startTimer();
+      }
 
       const destinations = document.querySelector('.destination-grid');
-      document.querySelector('.destination-arrow-button.is-next').addEventListener('click', () => {
-        destinations.append(destinations.firstElementChild);
-      });
-      document.querySelector('.destination-arrow-button.is-previous').addEventListener('click', () => {
-        destinations.prepend(destinations.lastElementChild);
-      });
+      function moveDestinations(direction) {
+        if (mobileHeader.matches) {
+          const card = destinations.querySelector('.destination-card');
+          const gap = parseFloat(getComputedStyle(destinations).columnGap) || 0;
+          destinations.scrollBy({ left: direction * (card.getBoundingClientRect().width + gap), behavior: 'smooth' });
+          return;
+        }
+        if (direction > 0) destinations.append(destinations.firstElementChild);
+        else destinations.prepend(destinations.lastElementChild);
+      }
+      document.querySelector('.destination-arrow-button.is-next').addEventListener('click', () => moveDestinations(1));
+      document.querySelector('.destination-arrow-button.is-previous').addEventListener('click', () => moveDestinations(-1));
 
       document.querySelector('.letters-form').addEventListener('submit', event => {
         event.preventDefault();
