@@ -6,7 +6,7 @@
   <meta name="description" content="Two friends, two bikes, and the roads in between. Follow the Two Dumb Men ride journal.">
   <meta name="theme-color" content="#29352d">
   <link rel="canonical" href="https://twodumbmen.web.app/">
-  <link rel="icon" href="data:,">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="style.css">
   <title>Two Dumb Men — Letters from the road</title>
 </head>
@@ -14,7 +14,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <main id="main">
     <header class="masthead">
-      <a class="brand" href="./" aria-label="Two Dumb Men home"><img class="brand-logo" src="media/White Logo.png" alt=""></a>
+      <a class="brand" href="./" aria-label="Two Dumb Men home"><img class="brand-logo" src="media/White Logo.png" data-default-src="media/White Logo.png" data-scrolled-src="media/Brown Logo.png" alt=""></a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="main-navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -165,6 +165,7 @@
       const dots = [...document.querySelectorAll('.slide-dot')];
       const carousel = document.querySelector('.hero-carousel');
       const masthead = document.querySelector('.masthead');
+      const brandLogo = masthead.querySelector('.brand-logo');
       const menuToggle = document.querySelector('.menu-toggle');
       const mobileHeader = window.matchMedia('(max-width: 760px)');
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -182,6 +183,8 @@
       function updateHeader() {
         const scrolled = window.scrollY > 100;
         masthead.classList.toggle('is-scrolled', scrolled);
+        const logoSource = scrolled ? brandLogo.dataset.scrolledSrc : brandLogo.dataset.defaultSrc;
+        if (brandLogo.getAttribute('src') !== logoSource) brandLogo.setAttribute('src', logoSource);
         if (!scrolled || !mobileHeader.matches) setMenuOpen(false);
       }
 

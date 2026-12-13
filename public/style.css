@@ -70,7 +70,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--orange); outlin
 .brand-logo { display: block; width: clamp(88px, 7.2vw, 108px); height: auto; transition: width 300ms ease; }
 .masthead nav { display: flex; justify-content: center; align-items: center; gap: .4rem; }
 .menu-toggle { display: none; }
-.masthead nav a { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: .7rem 1.2rem; border: 1px solid #fff6e3; border-radius: 100px; background: #f5eddc; color: #352e29; text-decoration: none; text-transform: uppercase; font-size: .73rem; font-weight: 700; letter-spacing: .09em; white-space: nowrap; transition: background-color .2s ease, transform .2s ease; }
+.masthead nav a { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: .7rem 1.2rem; border: 1px solid #fff6e3; border-radius: 100px; background: #f5eddc; color: #352e29; text-decoration: none; text-transform: uppercase; font-size: .73rem; font-weight: 700; letter-spacing: .09em; white-space: nowrap; transition: background-color .2s ease, border-color .45s ease, transform .2s ease; }
+.masthead.is-scrolled nav a { border-color: #392e29; }
 .masthead nav a:hover { background: #fffaf0; transform: translateY(-2px); }
 #destinations, #story, #letters { scroll-margin-top: 6rem; }
 .letters-link { justify-self: end; display: inline-flex; justify-content: center; align-items: center; gap: 1rem; min-height: 50px; padding: .7rem 1.5rem; border-radius: 100px; background: #24645f; color: var(--white); text-decoration: none; text-transform: uppercase; font-size: .73rem; font-weight: 700; letter-spacing: .1em; white-space: nowrap; }

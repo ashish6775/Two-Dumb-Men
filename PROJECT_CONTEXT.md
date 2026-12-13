@@ -25,9 +25,12 @@ Updated 13 December 2026.
   overlay has The Journal, Destinations, Our Story, and Resources links, the
   Two Dumb Men wordmark at left, and a Letters from the road link at right.
   After scrolling, the header stays fixed at the top on a light beige background;
-  on mobile, it provides an expandable hamburger menu.
-- The upper-left header wordmark is the supplied transparent PNG at
-  `public/media/two-dumb-men-header-logo.png`.
+  its logo changes from the white `public/media/White Logo.png` to the brown
+  `public/media/Brown Logo.png` and changes back at the top; on mobile, it
+  provides an expandable hamburger menu. Navigation buttons gain thin brown
+  borders in the scrolled state.
+- The browser tab uses `public/favicon.svg`, with the mountain mark from the
+  footer rendered as a solid shape in `#24645f`.
 - The center circular badge was removed from the carousel slides.
 - The first carousel image has the headline “Growing up. Roaming free.” and
   supporting copy about Abhishek and Ashish taking the long way round. It uses
