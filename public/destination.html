@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical travel guide to the roads, seasons, budgets, and essentials for a Himalayan trip.">
+  <meta name="theme-color" content="#29352d">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <title>Destination guide — Two Dumb Men</title>
+</head>
+<body class="destination-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="destination-header">
+    <a class="destination-brand" href="./" aria-label="Two Dumb Men home">
+      <img src="media/Brown Logo.png" alt="Two Dumb Men">
+    </a>
+    <a class="destination-back-link" href="./#destinations"><span aria-hidden="true">←</span> All destinations</a>
+  </header>
+
+  <main id="main">
+    <section class="destination-hero" aria-labelledby="destination-title">
+      <img class="destination-hero-image" id="destination-image" alt="">
+      <div class="destination-hero-copy">
+        <p class="destination-hero-eyebrow">A field guide to</p>
+        <h1 id="destination-title">Destination</h1>
+        <p class="destination-hero-subtitle" id="destination-tagline"></p>
+      </div>
+      <a class="destination-back-chip" href="./#destinations">← Back to all destinations</a>
+    </section>
+
+    <div class="destination-detail-content">
+      <section class="destination-overview" aria-labelledby="about-title">
+        <div class="destination-overview-copy">
+          <p class="detail-eyebrow">Get to know the place</p>
+          <h2 id="about-title">A little about <span id="about-place"></span></h2>
+          <p id="destination-description"></p>
+        </div>
+        <dl class="destination-location">
+          <div>
+            <dt>Location</dt>
+            <dd id="destination-location"></dd>
+          </div>
+          <div>
+            <dt>Known for</dt>
+            <dd id="destination-known-for"></dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="detail-section" aria-labelledby="getting-there-title">
+        <div class="detail-section-heading">
+          <p class="detail-eyebrow">Plan the journey</p>
+          <h2 id="getting-there-title">How to get there</h2>
+          <p>Mountain journeys take time. Check current road, rail, flight, and weather updates before setting out.</p>
+        </div>
+        <div class="destination-access-grid" id="destination-access"></div>
+      </section>
+
+      <section class="destination-route-section" aria-label="Routes and connectivity">
+        <div class="destination-route-copy">
+          <p class="detail-eyebrow">On the map</p>
+          <h2>Routes &amp; connections</h2>
+          <p id="destination-route"></p>
+        </div>
+        <div class="destination-connectivity">
+          <h3>Connected to</h3>
+          <p id="destination-connectivity-summary"></p>
+          <ul id="destination-hubs"></ul>
+        </div>
+      </section>
+
+      <section class="destination-travel-section" aria-label="When to visit and estimated budgets">
+        <div class="destination-season">
+          <p class="detail-eyebrow">Pick your window</p>
+          <h2>Best season to visit</h2>
+          <p id="destination-season"></p>
+        </div>
+        <div class="destination-budget">
+          <p class="detail-eyebrow">Plan your spend</p>
+          <h2>Average trip budget</h2>
+          <p class="destination-budget-basis" id="destination-budget-basis"></p>
+          <div class="destination-budget-grid" id="destination-budget"></div>
+          <p class="destination-budget-note" id="destination-budget-note"></p>
+        </div>
+      </section>
+
+      <section class="destination-caution" aria-labelledby="precautions-title">
+        <div>
+          <p class="detail-eyebrow">A note before you go</p>
+          <h2 id="precautions-title">Things to remember</h2>
+        </div>
+        <ul id="destination-precautions"></ul>
+      </section>
+
+      <p class="destination-cost-disclaimer">All budgets are approximate Indian rupee estimates and can change with season, transport, permits, and stay choices. Confirm current local conditions and prices before booking.</p>
+      <a class="destination-end-link" href="./#destinations">Explore another destination <span aria-hidden="true">↗</span></a>
+    </div>
+  </main>
+
+  <footer class="detail-footer">
+    <a class="destination-brand" href="./" aria-label="Two Dumb Men home">
+      <img src="media/White Logo.png" alt="Two Dumb Men">
+    </a>
+    <p>A little less stuff. A little more world.</p>
+    <a href="./#destinations">Back to all destinations <span aria-hidden="true">↑</span></a>
+  </footer>
+  <p class="destination-error" id="destination-error" role="alert" hidden>
+    We couldn’t find that destination. <a href="./#destinations">Browse all destinations</a>.
+  </p>
+  <script src="destination.js" defer></script>
+</body>
+</html>
