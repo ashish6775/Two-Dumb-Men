@@ -16,19 +16,22 @@ Updated 13 December 2026.
   Its warm, editorial travel-blog layout is inspired by Hostinger's The
   Wandering Hartleys family travel blog template:
   https://www.hostinger.com/in/templates/website/family/the-wandering-hartleys-family-travel-blog
-- The first viewport is a full-screen carousel on desktop, currently with one
-  slide. The slide pairs two images in equal panels, with a thin white divider that is
-  vertical on desktop and horizontal on mobile. The panels sit side by side on
-  desktop and stack on mobile. Rotation and swipe navigation activate when
-  multiple slides are present; pagination works with matching slide dots.
-  Automatic motion is paused when the visitor prefers reduced motion. The top
+- The first viewport has a centered carousel tile with five highlights.
+  Its opening tile keeps two photos in equal panels, with a thin white divider
+  that is vertical on desktop and horizontal on mobile. Four following
+  highlights use full-tile photos. The opening photos sit side by side on
+  desktop and stack on mobile. A fixed
+  bottom-left “Growing up. Roaming free.” headline and copy overlay every slide.
+  Social icons sit at the bottom right. Slides rotate every three seconds, with
+  swipe, edge-arrow, and pagination navigation.
+  The tile sits below the dark header, spans 97.5% of the viewport width, and
+  fills the remaining first-screen height so the next section stays below the
+  fold. Automatic motion is paused when the visitor prefers reduced motion. The top
   overlay has The Journal, Destinations, Our Story, and Resources links, the
   Two Dumb Men wordmark at left, and a Letters from the road link at right.
-  After scrolling, the header stays fixed at the top on a light beige background;
-  its logo changes from the white `public/media/White Logo.png` to the brown
-  `public/media/Brown Logo.png` and changes back at the top; on mobile, it
-  provides an expandable hamburger menu. Navigation buttons gain thin brown
-  borders in the scrolled state.
+  The header uses a dark-green background with a white logo and stays fixed
+  in that style after scrolling; on mobile, it provides an expandable hamburger
+  menu. Navigation buttons gain thin brown borders in the scrolled state.
 - The browser tab uses `public/favicon.svg`, with the mountain mark from the
   footer rendered as a solid shape in `#24645f`.
 - The center circular badge was removed from the carousel slides.
@@ -61,7 +64,7 @@ Updated 13 December 2026.
   website. Uppercase labels and interface text remain DM Sans. The
   destinations section has
   reduced top padding and a tighter heading-to-card gap.
-- The carousel currently has one slide. Its desktop left panel uses
+- The first carousel slide's desktop left panel uses
   `public/media/first-carousel-right.webp`; its second panel uses
   `public/media/first-carousel-second.webp`, copied directly from
   `/Users/ashish/Documents/watermarked_img_1186753097197430976_compressed.webp`.
