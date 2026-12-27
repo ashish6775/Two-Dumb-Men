@@ -17,10 +17,11 @@ Updated 13 December 2026.
   Wandering Hartleys family travel blog template:
   https://www.hostinger.com/in/templates/website/family/the-wandering-hartleys-family-travel-blog
 - The first viewport has a centered carousel tile with five highlights.
-  Its opening tile keeps two photos in equal panels, with a thin white divider
-  that is vertical on desktop and horizontal on mobile. Four following
-  highlights use full-tile photos. The opening photos sit side by side on
-  desktop and stack on mobile. A fixed
+  Its opening tile uses a full-tile selfie of both riders by the lake. The
+  second tile keeps two photos in equal panels, with a thin white divider that
+  is vertical on desktop and horizontal on mobile. The other highlights use
+  full-tile photos. The split photos sit side by side on desktop and stack on
+  mobile. A fixed
   bottom-left “Growing up. Roaming free.” headline and copy overlay every slide.
   Social icons sit at the bottom right. Slides rotate every three seconds, with
   swipe, edge-arrow, and pagination navigation.
