@@ -32,7 +32,9 @@ Updated 13 December 2026.
   Two Dumb Men wordmark at left, and a Letters from the road link at right.
   The header uses a dark-green background with a white logo and stays fixed
   in that style after scrolling; on mobile, it provides an expandable hamburger
-  menu. Navigation buttons gain thin brown borders in the scrolled state.
+  menu. Navigation buttons gain thin brown borders in the scrolled state. The
+  Services navigation dropdown lists trip-planning offerings and has a nested
+  Rentals menu for camera and microphone equipment.
 - The browser tab uses `public/favicon.svg`, with the mountain mark from the
   footer rendered as a solid shape in `#24645f`.
 - The center circular badge was removed from the carousel slides.
