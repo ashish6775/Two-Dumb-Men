@@ -21,29 +21,32 @@
       <nav id="main-navigation" aria-label="Main navigation">
         <a href="#journal">The Journal</a>
         <a href="#destinations">Destinations</a>
-        <a href="#story">Our Story</a>
         <a href="#resources">Resources</a>
         <div class="nav-dropdown">
-          <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="services-menu">Services <span aria-hidden="true">⌄</span></button>
+          <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="services-menu">Our Services <span aria-hidden="true">⌄</span></button>
           <div class="nav-dropdown-menu" id="services-menu">
             <ul class="service-options" aria-label="Services">
-              <li><span>Itinerary Planning</span></li>
-              <li><span>Offbeat Location</span></li>
-              <li><span>Route Planning</span></li>
-              <li><span>Hotel Recommendation</span></li>
-              <li><span>Budget Discussion</span></li>
+              <li><a href="services.html?service=itinerary-planning">Itinerary Planning</a></li>
+              <li><a href="services.html?service=offbeat-location">Offbeat Location</a></li>
+              <li><a href="services.html?service=route-planning">Route Planning</a></li>
+              <li><a href="services.html?service=hotel-recommendation">Hotel Recommendation</a></li>
+              <li><a href="services.html?service=budget-discussion">Budget Discussion</a></li>
               <li class="rentals-dropdown">
-                <button class="rentals-toggle" type="button" aria-expanded="false" aria-controls="rentals-menu">Rentals <span aria-hidden="true">›</span></button>
+                <div class="rentals-heading">
+                  <a href="services.html?service=rentals">Rentals</a>
+                  <button class="rentals-toggle" type="button" aria-label="Show rental options" aria-expanded="false" aria-controls="rentals-menu"><span aria-hidden="true">›</span></button>
+                </div>
                 <ul class="rentals-menu" id="rentals-menu" aria-label="Rentals">
-                  <li><span>DJI Action 4</span></li>
-                  <li><span>DJI Action 5</span></li>
-                  <li><span>Insta 360 X3</span></li>
-                  <li><span>DJI Mini Mic</span></li>
+                  <li><a href="services.html?service=dji-action-4">DJI Action 4</a></li>
+                  <li><a href="services.html?service=dji-action-5">DJI Action 5</a></li>
+                  <li><a href="services.html?service=insta-360-x3">Insta 360 X3</a></li>
+                  <li><a href="services.html?service=dji-mini-mic">DJI Mini Mic</a></li>
                 </ul>
               </li>
             </ul>
           </div>
         </div>
+        <a href="#story">About Us</a>
       </nav>
       <a class="letters-link" href="#letters">Letters from the road <span aria-hidden="true">↗</span></a>
     </header>
