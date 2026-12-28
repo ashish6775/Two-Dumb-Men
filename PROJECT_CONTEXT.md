@@ -28,13 +28,14 @@ Updated 13 December 2026.
   The tile sits below the dark header, spans 97.5% of the viewport width, and
   fills the remaining first-screen height so the next section stays below the
   fold. Automatic motion is paused when the visitor prefers reduced motion. The top
-  overlay has The Journal, Destinations, Our Story, and Resources links, the
+  overlay has The Journal, Destinations, Resources, Our Services, and About Us links, the
   Two Dumb Men wordmark at left, and a Letters from the road link at right.
   The header uses a dark-green background with a white logo and stays fixed
   in that style after scrolling; on mobile, it provides an expandable hamburger
   menu. Navigation buttons gain thin brown borders in the scrolled state. The
-  Services navigation dropdown lists trip-planning offerings and has a nested
-  Rentals menu for camera and microphone equipment.
+  Our Services navigation dropdown links to a reusable service details page for
+  each trip-planning and rental option. The selected option is shown as the page
+  heading; Rentals also has a nested menu for camera and microphone equipment.
 - The browser tab uses `public/favicon.svg`, with the mountain mark from the
   footer rendered as a solid shape in `#24645f`.
 - The center circular badge was removed from the carousel slides.
@@ -126,7 +127,7 @@ Updated 13 December 2026.
   generic.
 - Newsletter signup is only a front-end preview and needs a mailing-list
   provider and privacy details before collecting addresses.
-- The header’s Our Story link now scrolls to the new story section. The Journal
+- The header’s About Us link scrolls to the story section. The Journal
   and Resources links still point to sections that were removed.
 - The latest carousel and destinations layout have not been visually checked
   in a browser at mobile and desktop sizes.
