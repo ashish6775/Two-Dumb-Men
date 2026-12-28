@@ -23,6 +23,27 @@
         <a href="#destinations">Destinations</a>
         <a href="#story">Our Story</a>
         <a href="#resources">Resources</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="services-menu">Services <span aria-hidden="true">⌄</span></button>
+          <div class="nav-dropdown-menu" id="services-menu">
+            <ul class="service-options" aria-label="Services">
+              <li><span>Itinerary Planning</span></li>
+              <li><span>Offbeat Location</span></li>
+              <li><span>Route Planning</span></li>
+              <li><span>Hotel Recommendation</span></li>
+              <li><span>Budget Discussion</span></li>
+              <li class="rentals-dropdown">
+                <button class="rentals-toggle" type="button" aria-expanded="false" aria-controls="rentals-menu">Rentals <span aria-hidden="true">›</span></button>
+                <ul class="rentals-menu" id="rentals-menu" aria-label="Rentals">
+                  <li><span>DJI Action 4</span></li>
+                  <li><span>DJI Action 5</span></li>
+                  <li><span>Insta 360 X3</span></li>
+                  <li><span>DJI Mini Mic</span></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
       </nav>
       <a class="letters-link" href="#letters">Letters from the road <span aria-hidden="true">↗</span></a>
     </header>
@@ -192,6 +213,10 @@
       const masthead = document.querySelector('.masthead');
       const brandLogo = masthead.querySelector('.brand-logo');
       const menuToggle = document.querySelector('.menu-toggle');
+      const servicesDropdown = document.querySelector('.nav-dropdown');
+      const servicesToggle = document.querySelector('.nav-dropdown-toggle');
+      const rentalsDropdown = document.querySelector('.rentals-dropdown');
+      const rentalsToggle = document.querySelector('.rentals-toggle');
       const mobileHeader = window.matchMedia('(max-width: 760px)');
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
       let active = 0;
@@ -203,6 +228,12 @@
         masthead.classList.toggle('mobile-menu-open', open);
         menuToggle.setAttribute('aria-expanded', String(open));
         menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+        if (!open) {
+          servicesDropdown.classList.remove('is-open');
+          servicesToggle.setAttribute('aria-expanded', 'false');
+          rentalsDropdown.classList.remove('is-open');
+          rentalsToggle.setAttribute('aria-expanded', 'false');
+        }
       }
 
       function updateHeader() {
@@ -215,6 +246,37 @@
 
       menuToggle.addEventListener('click', () => {
         setMenuOpen(!masthead.classList.contains('mobile-menu-open'));
+      });
+      servicesToggle.addEventListener('click', () => {
+        const open = !servicesDropdown.classList.contains('is-open');
+        servicesDropdown.classList.toggle('is-open', open);
+        servicesToggle.setAttribute('aria-expanded', String(open));
+        if (!open) {
+          rentalsDropdown.classList.remove('is-open');
+          rentalsToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+      rentalsToggle.addEventListener('click', () => {
+        const open = !rentalsDropdown.classList.contains('is-open');
+        rentalsDropdown.classList.toggle('is-open', open);
+        rentalsToggle.setAttribute('aria-expanded', String(open));
+      });
+      document.addEventListener('click', event => {
+        if (!servicesDropdown.contains(event.target)) {
+          servicesDropdown.classList.remove('is-open');
+          servicesToggle.setAttribute('aria-expanded', 'false');
+          rentalsDropdown.classList.remove('is-open');
+          rentalsToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && servicesDropdown.classList.contains('is-open')) {
+          servicesDropdown.classList.remove('is-open');
+          servicesToggle.setAttribute('aria-expanded', 'false');
+          rentalsDropdown.classList.remove('is-open');
+          rentalsToggle.setAttribute('aria-expanded', 'false');
+          servicesToggle.focus();
+        }
       });
       masthead.querySelectorAll('nav a, .letters-link').forEach(link => {
         link.addEventListener('click', () => setMenuOpen(false));
